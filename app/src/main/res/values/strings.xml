@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sales Tracker</string>
+    <string name="add_sale">Tambah Penjualan</string>
+    <string name="edit_sale">Edit Penjualan</string>
+    <string name="delete_sale">Hapus Penjualan</string>
+    <string name="sales_report">Laporan Penjualan</string>
+    <string name="product_name">Nama Produk</string>
+    <string name="quantity">Jumlah</string>
+    <string name="price">Harga</string>
+    <string name="total_price">Total Harga</string>
+    <string name="date">Tanggal</string>
+    <string name="note">Catatan</string>
+</resources>
